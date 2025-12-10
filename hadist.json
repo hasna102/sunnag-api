@@ -5,7 +5,7 @@
     {
       "id": 1,
       "judul": "Shalat Dhuha",
-      "kategori": "Ibadah Harian",
+      "kategori": "Ibadah",
       "deskripsi": "Shalat sunnah 2–12 rakaat yang dilakukan setelah matahari naik.",
       "poin": 10,
       "contoh_dalil": "Barangsiapa menjaga shalat Dhuha, diampuni dosa-dosanya (HR. Tirmidzi)."
@@ -13,7 +13,7 @@
     {
       "id": 2,
       "judul": "Membaca Al-Qur'an",
-      "kategori": "Ibadah Harian",
+      "kategori": "Ibadah",
       "deskripsi": "Membaca minimal 1 halaman atau lebih setiap hari.",
       "poin": 15,
       "contoh_dalil": "Bacalah Al-Qur'an, karena ia akan menjadi penolong pada hari kiamat (HR. Muslim)."
@@ -45,7 +45,7 @@
     {
       "id": 6,
       "judul": "Puasa Sunnah Senin Kamis",
-      "kategori": "Ibadah Mingguan",
+      "kategori": "Kebiasaan",
       "deskripsi": "Puasa sunnah yang dikerjakan setiap hari Senin dan Kamis.",
       "poin": 20,
       "contoh_dalil": "Amal diangkat pada hari Senin dan Kamis (HR. Tirmidzi)."
@@ -53,7 +53,7 @@
     {
       "id": 7,
       "judul": "Sedekah Harian",
-      "kategori": "Kebaikan Sosial",
+      "kategori": "Kebiasaan",
       "deskripsi": "Sedekah uang atau tindakan seperti memberikan makanan.",
       "poin": 20,
       "contoh_dalil": "Sedekah dapat menghapus dosa sebagaimana air mematikan api (HR. Tirmidzi)."
@@ -61,7 +61,7 @@
     {
       "id": 8,
       "judul": "Shalat Tahajud",
-      "kategori": "Ibadah Malam",
+      "kategori": "Ibadah",
       "deskripsi": "Shalat sunnah malam minimal 2 rakaat sebelum Subuh.",
       "poin": 30,
       "contoh_dalil": "Tahajud adalah kehormatan bagi orang beriman (HR. Hakim)."
@@ -81,6 +81,86 @@
       "deskripsi": "Memperbanyak istighfar minimal 100x sehari.",
       "poin": 10,
       "contoh_dalil": "Nabi beristighfar 100 kali sehari (HR. Muslim)."
+    },
+    {
+      "id": 11,
+      "judul": "Bersiwak",
+      "kategori": "Kebersihan",
+      "deskripsi": "Membersihkan gigi dengan siwak sebelum shalat dan membaca Al-Qur'an.",
+      "poin": 10,
+      "contoh_dalil": "Seandainya tidak memberatkan umatku, akan aku wajibkan siwak setiap akan shalat (HR. Bukhari)."
+    },
+    {
+      "id": 12,
+      "judul": "Memotong Kuku",
+      "kategori": "Kebersihan",
+      "deskripsi": "Rutin memotong kuku agar tetap bersih dan tidak panjang.",
+      "poin": 5,
+      "contoh_dalil": "Fitrah itu terdiri dari lima: khitan, mencukur bulu kemaluan, memotong kuku, mencabut bulu ketiak... (HR. Bukhari Muslim)."
+    },
+    {
+      "id": 13,
+      "judul": "Menjaga Wudhu",
+      "kategori": "Kebiasaan",
+      "deskripsi": "Berupaya selalu dalam keadaan berwudhu.",
+      "poin": 10,
+      "contoh_dalil": "Tidaklah seorang hamba tidur dalam keadaan suci (berwudhu) kecuali malaikat menjaganya (HR. Ibnu Hibban)."
+    },
+    {
+      "id": 14,
+      "judul": "Mengucap Salam",
+      "kategori": "Kebiasaan",
+      "deskripsi": "Menyebarkan salam kepada orang lain, baik dikenal atau tidak.",
+      "poin": 5,
+      "contoh_dalil": "Sebarkanlah salam di antara kalian (HR. Muslim)."
+    },
+    {
+      "id": 15,
+      "judul": "Tersenyum",
+      "kategori": "Kebiasaan",
+      "deskripsi": "Tersenyum kepada orang lain dengan niat ibadah.",
+      "poin": 5,
+      "contoh_dalil": "Senyummu kepada saudaramu adalah sedekah (HR. Tirmidzi)."
+    },
+    {
+      "id": 16,
+      "judul": "Masuk WC Dengan Kaki Kiri",
+      "kategori": "Kebiasaan",
+      "deskripsi": "Adab masuk toilet dengan kaki kiri dan membaca doa.",
+      "poin": 3,
+      "contoh_dalil": "Nabi membaca doa saat masuk WC (HR. Bukhari)."
+    },
+    {
+      "id": 17,
+      "judul": "Keluar WC Dengan Kaki Kanan",
+      "kategori": "Kebiasaan",
+      "deskripsi": "Keluar toilet dengan kaki kanan dan membaca doa.",
+      "poin": 3,
+      "contoh_dalil": "Nabi mengucapkan ghufranaka setelah keluar dari WC (HR. Abu Dawud)."
+    },
+    {
+      "id": 18,
+      "judul": "Makan Dengan Tangan Kanan",
+      "kategori": "Kebiasaan",
+      "deskripsi": "Makan dengan tangan kanan dan menyebut nama Allah.",
+      "poin": 5,
+      "contoh_dalil": "Wahai anak, sebutlah nama Allah dan makanlah dengan tangan kanan (HR. Bukhari)."
+    },
+    {
+      "id": 19,
+      "judul": "Tidur Dengan Wudhu",
+      "kategori": "Adab",
+      "deskripsi": "Sebelum tidur berwudhu seperti wudhu untuk shalat.",
+      "poin": 5,
+      "contoh_dalil": "Jika engkau mendatangi tempat tidurmu, berwudhulah seperti wudhu untuk shalat (HR. Bukhari)."
+    },
+    {
+      "id": 20,
+      "judul": "Menyisir Rambut dan Berpenampilan Rapi",
+      "kategori": "Kebersihan",
+      "deskripsi": "Merawat rambut, menjaga kerapihan dan kebersihan tubuh.",
+      "poin": 5,
+      "contoh_dalil": "Barangsiapa memiliki rambut, maka hendaknya ia memuliakannya (HR. Abu Dawud)."
     }
   ]
 }
