@@ -1,0 +1,86 @@
+{
+  "status": "success",
+  "updated": "2025-01-01",
+  "sunnah_list": [
+    {
+      "id": 1,
+      "judul": "Shalat Dhuha",
+      "kategori": "Ibadah Harian",
+      "deskripsi": "Shalat sunnah 2–12 rakaat yang dilakukan setelah matahari naik.",
+      "poin": 10,
+      "contoh_dalil": "Barangsiapa menjaga shalat Dhuha, diampuni dosa-dosanya (HR. Tirmidzi)."
+    },
+    {
+      "id": 2,
+      "judul": "Membaca Al-Qur'an",
+      "kategori": "Ibadah Harian",
+      "deskripsi": "Membaca minimal 1 halaman atau lebih setiap hari.",
+      "poin": 15,
+      "contoh_dalil": "Bacalah Al-Qur'an, karena ia akan menjadi penolong pada hari kiamat (HR. Muslim)."
+    },
+    {
+      "id": 3,
+      "judul": "Dzikir Pagi",
+      "kategori": "Dzikir",
+      "deskripsi": "Dzikir yang dibaca setelah Subuh sampai matahari meninggi.",
+      "poin": 10,
+      "contoh_dalil": "Barangsiapa membaca dzikir pagi, ia dicukupkan dari segala urusan (HR. Abu Dawud)."
+    },
+    {
+      "id": 4,
+      "judul": "Dzikir Petang",
+      "kategori": "Dzikir",
+      "deskripsi": "Dzikir yang dibaca setelah Ashar sampai Maghrib.",
+      "poin": 10,
+      "contoh_dalil": "Dzikir petang menjaga seseorang dari keburukan malam (HR. Tirmidzi)."
+    },
+    {
+      "id": 5,
+      "judul": "Berdoa Sebelum Tidur",
+      "kategori": "Adab",
+      "deskripsi": "Membaca doa sebelum tidur dan memiringkan tubuh ke kanan.",
+      "poin": 5,
+      "contoh_dalil": "Sunnah Nabi tidur ke sisi kanan sambil membaca doa (HR. Bukhari)."
+    },
+    {
+      "id": 6,
+      "judul": "Puasa Sunnah Senin Kamis",
+      "kategori": "Ibadah Mingguan",
+      "deskripsi": "Puasa sunnah yang dikerjakan setiap hari Senin dan Kamis.",
+      "poin": 20,
+      "contoh_dalil": "Amal diangkat pada hari Senin dan Kamis (HR. Tirmidzi)."
+    },
+    {
+      "id": 7,
+      "judul": "Sedekah Harian",
+      "kategori": "Kebaikan Sosial",
+      "deskripsi": "Sedekah uang atau tindakan seperti memberikan makanan.",
+      "poin": 20,
+      "contoh_dalil": "Sedekah dapat menghapus dosa sebagaimana air mematikan api (HR. Tirmidzi)."
+    },
+    {
+      "id": 8,
+      "judul": "Shalat Tahajud",
+      "kategori": "Ibadah Malam",
+      "deskripsi": "Shalat sunnah malam minimal 2 rakaat sebelum Subuh.",
+      "poin": 30,
+      "contoh_dalil": "Tahajud adalah kehormatan bagi orang beriman (HR. Hakim)."
+    },
+    {
+      "id": 9,
+      "judul": "Shalawat 100x",
+      "kategori": "Dzikir",
+      "deskripsi": "Bershalawat minimal 100x setiap hari.",
+      "poin": 15,
+      "contoh_dalil": "Yang paling utama mencintai Nabi adalah yang paling banyak shalawat (HR. Tirmidzi)."
+    },
+    {
+      "id": 10,
+      "judul": "Istighfar 100x",
+      "kategori": "Dzikir",
+      "deskripsi": "Memperbanyak istighfar minimal 100x sehari.",
+      "poin": 10,
+      "contoh_dalil": "Nabi beristighfar 100 kali sehari (HR. Muslim)."
+    }
+  ]
+}
