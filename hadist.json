@@ -4,163 +4,93 @@
   "sunnah_list": [
     {
       "id": 1,
-      "judul": "Shalat Dhuha",
       "kategori": "Ibadah",
-      "deskripsi": "Shalat sunnah 2–12 rakaat yang dilakukan setelah matahari naik.",
-      "poin": 10,
-      "contoh_dalil": "Barangsiapa menjaga shalat Dhuha, diampuni dosa-dosanya (HR. Tirmidzi)."
+      "judul": "Shalat Dhuha",
+      "deskripsi": "Shalat sunnah yang dilakukan pada waktu matahari mulai naik hingga menjelang waktu zuhur. Termasuk amalan yang membuka pintu rezeki dan menghapus dosa kecil.",
+      "manfaat_pahala": "Mendatangkan kelapangan rezeki, dicukupkan oleh Allah sepanjang hari, serta mendapatkan pahala sedekah bagi setiap persendian.",
+      "cara_melakukan": "Dikerjakan minimal 2 rakaat dan maksimal 12 rakaat dengan dua rakaat salam.",
+      "waktu": "Waktu dhuha, kira-kira jam 07.00–11.00."
     },
     {
       "id": 2,
-      "judul": "Membaca Al-Qur'an",
       "kategori": "Ibadah",
-      "deskripsi": "Membaca minimal 1 halaman atau lebih setiap hari.",
-      "poin": 15,
-      "contoh_dalil": "Bacalah Al-Qur'an, karena ia akan menjadi penolong pada hari kiamat (HR. Muslim)."
+      "judul": "Shalat Tahajud",
+      "deskripsi": "Shalat sunnah yang dilakukan setelah tidur, di sepertiga malam terakhir. Menjadi sarana mendekatkan diri kepada Allah dengan doa yang mustajab.",
+      "manfaat_pahala": "Termasuk amalan yang mengangkat derajat, menghapus dosa, dan doa-doanya diijabah Allah.",
+      "cara_melakukan": "Tidur terlebih dahulu, lalu bangun dan mengerjakan shalat 2 rakaat dan ditutup witir.",
+      "waktu": "Sepertiga malam terakhir (sekitar 02.00–04.00)."
     },
     {
       "id": 3,
-      "judul": "Dzikir Pagi",
-      "kategori": "Dzikir",
-      "deskripsi": "Dzikir yang dibaca setelah Subuh sampai matahari meninggi.",
-      "poin": 10,
-      "contoh_dalil": "Barangsiapa membaca dzikir pagi, ia dicukupkan dari segala urusan (HR. Abu Dawud)."
+      "kategori": "Amalan",
+      "judul": "Membaca Shalawat 100x",
+      "deskripsi": "Mengucapkan shalawat sebagai bentuk cinta kepada Nabi, memohon berkah dan ketenangan hati.",
+      "manfaat_pahala": "Mendapatkan 10 rahmat dari Allah untuk setiap satu shalawat, dihapuskan kesusahan, dan diluaskan rezeki.",
+      "cara_melakukan": "Bisa dibaca kapan saja, misalnya 'Allahumma shalli ala Muhammad'.",
+      "waktu": "Kapan saja dalam sehari."
     },
     {
       "id": 4,
-      "judul": "Dzikir Petang",
-      "kategori": "Dzikir",
-      "deskripsi": "Dzikir yang dibaca setelah Ashar sampai Maghrib.",
-      "poin": 10,
-      "contoh_dalil": "Dzikir petang menjaga seseorang dari keburukan malam (HR. Tirmidzi)."
+      "kategori": "Amalan",
+      "judul": "Istighfar 100x",
+      "deskripsi": "Memohon ampun kepada Allah dengan membaca 'Astaghfirullah' secara konsisten.",
+      "manfaat_pahala": "Allah akan memberikan jalan keluar dari kesulitan, mendatangkan rezeki, dan keturunan.",
+      "cara_melakukan": "Baca istighfar dengan lisan atau hati sebanyak 100 kali.",
+      "waktu": "Bisa dilakukan pagi, sore, atau kapan saja."
     },
     {
       "id": 5,
-      "judul": "Berdoa Sebelum Tidur",
-      "kategori": "Adab",
-      "deskripsi": "Membaca doa sebelum tidur dan memiringkan tubuh ke kanan.",
-      "poin": 5,
-      "contoh_dalil": "Sunnah Nabi tidur ke sisi kanan sambil membaca doa (HR. Bukhari)."
+      "kategori": "Kebersihan",
+      "judul": "Menggunakan Siwak",
+      "deskripsi": "Membersihkan gigi menggunakan siwak sebelum shalat untuk menjaga kesehatan mulut dan mendapatkan ridha Allah.",
+      "manfaat_pahala": "Mendapatkan ridha Allah dan menjaga kebersihan sesuai sunnah Nabi.",
+      "cara_melakukan": "Menggosok gigi dengan siwak dari arah kanan ke kiri secara lembut.",
+      "waktu": "Sebelum shalat, setelah bangun tidur, atau sebelum membaca Al-Qur'an."
     },
     {
       "id": 6,
-      "judul": "Puasa Sunnah Senin Kamis",
-      "kategori": "Kebiasaan",
-      "deskripsi": "Puasa sunnah yang dikerjakan setiap hari Senin dan Kamis.",
-      "poin": 20,
-      "contoh_dalil": "Amal diangkat pada hari Senin dan Kamis (HR. Tirmidzi)."
+      "kategori": "Kebersihan",
+      "judul": "Memotong Kuku",
+      "deskripsi": "Menjaga kebersihan diri dengan merapikan kuku secara rutin untuk mencegah kotoran dan penyakit.",
+      "manfaat_pahala": "Termasuk fitrah yang dicintai Allah dan menjaga diri dari najis.",
+      "cara_melakukan": "Potong kuku dari tangan kanan terlebih dahulu hingga selesai semuanya.",
+      "waktu": "Sebaiknya dilakukan pada hari Jumat atau ketika kuku mulai panjang."
     },
     {
       "id": 7,
-      "judul": "Sedekah Harian",
-      "kategori": "Kebiasaan",
-      "deskripsi": "Sedekah uang atau tindakan seperti memberikan makanan.",
-      "poin": 20,
-      "contoh_dalil": "Sedekah dapat menghapus dosa sebagaimana air mematikan api (HR. Tirmidzi)."
+      "kategori": "Adab",
+      "judul": "Adab Tidur",
+      "deskripsi": "Mengikuti sunnah sebelum tidur seperti berwudhu, membaca doa, dan tidur miring ke kanan.",
+      "manfaat_pahala": "Dijaga malaikat sepanjang tidur dan mendapat ketenangan hati.",
+      "cara_melakukan": "Berwudhu, membaca ayat kursi, dzikir, dan berbaring ke sisi kanan.",
+      "waktu": "Dilakukan setiap malam sebelum tidur."
     },
     {
       "id": 8,
-      "judul": "Shalat Tahajud",
-      "kategori": "Ibadah",
-      "deskripsi": "Shalat sunnah malam minimal 2 rakaat sebelum Subuh.",
-      "poin": 30,
-      "contoh_dalil": "Tahajud adalah kehormatan bagi orang beriman (HR. Hakim)."
+      "kategori": "Adab",
+      "judul": "Mengucapkan Salam Ketika Masuk Rumah",
+      "deskripsi": "Sunnah memberi salam agar rumah diberkahi dan dijauhkan dari gangguan syaitan.",
+      "manfaat_pahala": "Mendatangkan ketenangan dan menumbuhkan keberkahan dalam keluarga.",
+      "cara_melakukan": "Ucapkan 'Assalamu’alaikum' saat membuka pintu rumah.",
+      "waktu": "Setiap kali masuk rumah."
     },
     {
       "id": 9,
-      "judul": "Shalawat 100x",
-      "kategori": "Dzikir",
-      "deskripsi": "Bershalawat minimal 100x setiap hari.",
-      "poin": 15,
-      "contoh_dalil": "Yang paling utama mencintai Nabi adalah yang paling banyak shalawat (HR. Tirmidzi)."
+      "kategori": "Kebiasaan",
+      "judul": "Puasa Senin Kamis",
+      "deskripsi": "Puasa sunnah rutin yang dilakukan pada hari Senin dan Kamis sebagai bentuk penyucian jiwa.",
+      "manfaat_pahala": "Pahala puasa yang besar, dibukanya pintu surga, dan amal diangkat pada hari tersebut.",
+      "cara_melakukan": "Niat puasa sunnah sebelum fajar dan menahan diri dari makan minum hingga magrib.",
+      "waktu": "Hari Senin dan Kamis."
     },
     {
       "id": 10,
-      "judul": "Istighfar 100x",
-      "kategori": "Dzikir",
-      "deskripsi": "Memperbanyak istighfar minimal 100x sehari.",
-      "poin": 10,
-      "contoh_dalil": "Nabi beristighfar 100 kali sehari (HR. Muslim)."
-    },
-    {
-      "id": 11,
-      "judul": "Bersiwak",
-      "kategori": "Kebersihan",
-      "deskripsi": "Membersihkan gigi dengan siwak sebelum shalat dan membaca Al-Qur'an.",
-      "poin": 10,
-      "contoh_dalil": "Seandainya tidak memberatkan umatku, akan aku wajibkan siwak setiap akan shalat (HR. Bukhari)."
-    },
-    {
-      "id": 12,
-      "judul": "Memotong Kuku",
-      "kategori": "Kebersihan",
-      "deskripsi": "Rutin memotong kuku agar tetap bersih dan tidak panjang.",
-      "poin": 5,
-      "contoh_dalil": "Fitrah itu terdiri dari lima: khitan, mencukur bulu kemaluan, memotong kuku, mencabut bulu ketiak... (HR. Bukhari Muslim)."
-    },
-    {
-      "id": 13,
-      "judul": "Menjaga Wudhu",
       "kategori": "Kebiasaan",
-      "deskripsi": "Berupaya selalu dalam keadaan berwudhu.",
-      "poin": 10,
-      "contoh_dalil": "Tidaklah seorang hamba tidur dalam keadaan suci (berwudhu) kecuali malaikat menjaganya (HR. Ibnu Hibban)."
-    },
-    {
-      "id": 14,
-      "judul": "Mengucap Salam",
-      "kategori": "Kebiasaan",
-      "deskripsi": "Menyebarkan salam kepada orang lain, baik dikenal atau tidak.",
-      "poin": 5,
-      "contoh_dalil": "Sebarkanlah salam di antara kalian (HR. Muslim)."
-    },
-    {
-      "id": 15,
-      "judul": "Tersenyum",
-      "kategori": "Kebiasaan",
-      "deskripsi": "Tersenyum kepada orang lain dengan niat ibadah.",
-      "poin": 5,
-      "contoh_dalil": "Senyummu kepada saudaramu adalah sedekah (HR. Tirmidzi)."
-    },
-    {
-      "id": 16,
-      "judul": "Masuk WC Dengan Kaki Kiri",
-      "kategori": "Kebiasaan",
-      "deskripsi": "Adab masuk toilet dengan kaki kiri dan membaca doa.",
-      "poin": 3,
-      "contoh_dalil": "Nabi membaca doa saat masuk WC (HR. Bukhari)."
-    },
-    {
-      "id": 17,
-      "judul": "Keluar WC Dengan Kaki Kanan",
-      "kategori": "Kebiasaan",
-      "deskripsi": "Keluar toilet dengan kaki kanan dan membaca doa.",
-      "poin": 3,
-      "contoh_dalil": "Nabi mengucapkan ghufranaka setelah keluar dari WC (HR. Abu Dawud)."
-    },
-    {
-      "id": 18,
-      "judul": "Makan Dengan Tangan Kanan",
-      "kategori": "Kebiasaan",
-      "deskripsi": "Makan dengan tangan kanan dan menyebut nama Allah.",
-      "poin": 5,
-      "contoh_dalil": "Wahai anak, sebutlah nama Allah dan makanlah dengan tangan kanan (HR. Bukhari)."
-    },
-    {
-      "id": 19,
-      "judul": "Tidur Dengan Wudhu",
-      "kategori": "Adab",
-      "deskripsi": "Sebelum tidur berwudhu seperti wudhu untuk shalat.",
-      "poin": 5,
-      "contoh_dalil": "Jika engkau mendatangi tempat tidurmu, berwudhulah seperti wudhu untuk shalat (HR. Bukhari)."
-    },
-    {
-      "id": 20,
-      "judul": "Menyisir Rambut dan Berpenampilan Rapi",
-      "kategori": "Kebersihan",
-      "deskripsi": "Merawat rambut, menjaga kerapihan dan kebersihan tubuh.",
-      "poin": 5,
-      "contoh_dalil": "Barangsiapa memiliki rambut, maka hendaknya ia memuliakannya (HR. Abu Dawud)."
+      "judul": "Sedekah Harian",
+      "deskripsi": "Memberikan sebagian harta untuk kebaikan, meskipun sedikit, secara rutin.",
+      "manfaat_pahala": "Menghapus dosa, melapangkan rezeki, dan menjadi pelindung di hari kiamat.",
+      "cara_melakukan": "Memberi makanan, uang, atau bantuan kecil secara konsisten.",
+      "waktu": "Setiap hari, kapan saja."
     }
   ]
 }
